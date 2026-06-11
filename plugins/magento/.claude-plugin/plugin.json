@@ -1,0 +1,10 @@
+{
+  "name": "magento",
+  "version": "1.0.0",
+  "description": "30 Magento 2 specialist skills for building, reviewing, debugging, optimizing, securing, and operating Magento 2 / Adobe Commerce stores. Covers backend modules, Hyva/Luma frontend, REST/GraphQL APIs, caching, indexing, deployment, and e-commerce data analysis.",
+  "author": {
+    "name": "dylinmat"
+  },
+  "repository": "https://github.com/dylinmat/magento2-skills-plugin",
+  "license": "MIT"
+}

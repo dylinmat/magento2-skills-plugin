@@ -1,0 +1,19 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "magento2-skills",
+  "description": "Magento 2 / Adobe Commerce agent skills: 30 domain specialists covering module development, frontend (Hyva/Luma), APIs, performance, security, indexing, deployment, and catalog/order operations.",
+  "owner": {
+    "name": "dylinmat"
+  },
+  "plugins": [
+    {
+      "name": "magento",
+      "description": "30 Magento 2 specialist skills for building, reviewing, debugging, optimizing, securing, and operating Magento 2 / Adobe Commerce stores. Covers backend modules, Hyva/Luma frontend, REST/GraphQL APIs, caching, indexing, deployment, and e-commerce data analysis.",
+      "author": {
+        "name": "dylinmat"
+      },
+      "source": "./plugins/magento",
+      "category": "development"
+    }
+  ]
+}
